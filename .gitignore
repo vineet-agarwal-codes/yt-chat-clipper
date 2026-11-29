@@ -1,0 +1,32 @@
+# Secrets & Auth Credentials (NEVER COMMIT)
+client_secrets.json
+token.json
+cookies.txt
+cookies.txt.bak
+studio_cookies.json
+studio_state.json
+.env
+.env.*
+
+# Runtime State, Databases & Logs
+*.db
+*.db-wal
+*.db-shm
+upload_queue.json
+channel_uploads_ledger.json
+continuous_pipeline_status.json
+processed_streams.json
+processed_gta6_streams.json
+logs/
+
+# Media Output & Virtualenv
+output/
+venv/
+__pycache__/
+*.pyc
+*.mp4
+*.jpg
+*.png
+*.ass
+*.wav
+*.tmp
